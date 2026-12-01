@@ -1,7 +1,10 @@
-balance = 10000
-amount = int(input("Enter withdrawal amount: "))
+maths = int(input("Enter Maths mark: "))
+science = int(input("Enter Science mark: "))
+english = int(input("Enter English mark: "))
 
-if amount > 0 and amount <= balance and amount % 500 == 0:
-    print("Withdrawal Possible")
+average = (maths + science + english) / 3
+
+if maths >= 80 and science >= 80 and average >= 85:
+    print("Eligible for Scholarship")
 else:
-    print("Withdrawal Not Possible")
+    print("Not Eligible for Scholarship")
